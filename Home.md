@@ -6,7 +6,7 @@ En esta Wiki colocaremos nuestros puntos de vista sobre la **Usabilidad**, **Dis
 
 - [Login](https://gitlab.com/yoin-mx/backend-v2/wikis/Login)
 - [Tablero](https://gitlab.com/yoin-mx/backend-v2/wikis/Tablero)
-- [Reportes Contables](https://gitlab.com/yoin-mx/backend-v2/wikis/ReportesContables)
+- [Reportes Contables](https://github.com/aguitech/doocumentar/wikis/ReportesContables)
 
 ## Créditos 
 
