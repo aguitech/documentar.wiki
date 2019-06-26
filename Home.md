@@ -4,13 +4,11 @@ En esta Wiki colocaremos nuestros puntos de vista sobre la **Usabilidad**, **Dis
 
 ## Módulos
 
-- [Login](https://gitlab.com/yoin-mx/backend-v2/wikis/Login)
-- [Tablero](https://gitlab.com/yoin-mx/backend-v2/wikis/Tablero)
+- [Login](https://github.com/aguitech/doocumentar/wikis/Login)
+- [Tablero](https://github.com/aguitech/doocumentar/wikis/Tablero)
 - [Reportes Contables](https://github.com/aguitech/doocumentar/wikis/ReportesContables)
 
 ## Créditos 
 
-* [Giovanni Aranda](https://gitlab.com/giovanniarandaa) :basketball:
-* Francisco Plata
-* Rosaura Moyers
-* Rodrigo Quintero
+* [Hector Aguilar](https://gitlab.com/aguitech) :soccer:
+* [Hector Aguilar](https://github.com/aguitech) :soccer:
