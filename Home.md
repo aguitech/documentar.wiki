@@ -4,9 +4,9 @@ En esta Wiki colocaremos nuestros puntos de vista sobre la **Usabilidad**, **Dis
 
 ## Módulos
 
-- [Login](https://github.com/aguitech/doocumentar/wikis/Login)
-- [Tablero](https://github.com/aguitech/doocumentar/wikis/Tablero)
-- [Reportes Contables](https://github.com/aguitech/doocumentar/wikis/ReportesContables)
+- [Login](https://github.com/aguitech/documentar/wikis/Login)
+- [Tablero](https://github.com/aguitech/documentar/wikis/Tablero)
+- [Reportes Contables](https://github.com/aguitech/documentar/wikis/ReportesContables)
 
 ## Créditos 
 
