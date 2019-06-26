@@ -1,0 +1,1 @@
+Esta es la sección de tablero
