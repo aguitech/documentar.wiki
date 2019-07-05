@@ -166,3 +166,113 @@ No language indicated, so no syntax highlighting.
 s = "There is no highlighting for this."
 But let's throw in a <b>tag</b>.
 ```
+
+
+
+```mermaid
+graph TD;
+  A-->B;
+  A-->C;
+  B-->D;
+  C-->D;
+```
+
+
+
+
+Sometimes you want to :monkey: around a bit and add some :star2: to your :speech_balloon:. Well we have a gift for you:
+
+:zap: You can use emoji anywhere GFM is supported. :v:
+
+You can use it to point out a :bug: or warn about :speak_no_evil: patches. And if someone improves your really :snail: code, send them some :birthday:. People will :heart: you for that.
+
+If you are new to this, don't be :fearful:. You can easily join the emoji :family:. All you need to do is to look up one of the supported codes.
+
+Consult the [Emoji Cheat Sheet](https://www.emojicopy.com) for a list of all supported emoji codes. :thumbsup:
+
+
+
+YAML (---):
+
+---
+title: About Front Matter
+example:
+language: yaml
+---
+
+
+TOML (+++):
+
++++
+title = "About Front Matter"
+[example]
+language = "toml"
++++
+
+
+
+
+JSON (;;;):
+
+;;;
+{
+  "title": "About Front Matter"
+  "example": {
+    "language": "json"
+  }
+}
+;;;
+
+
+
+
+
+
+---php
+$title = "About Front Matter";
+$example = array(
+  'language' => "php",
+);
+---
+
+
+With inline diff tags you can display {+ additions +} or [- deletions -].
+
+
+- {+ addition 1 +}
+- [+ addition 2 +]
+- {- deletion 3 -}
+- [- deletion 4 -]
+
+
+
+
+
+Math
+
+This math is inline $`a^2+b^2=c^2`$.
+
+This is on a separate line
+
+```math
+a^2+b^2=c^2
+```
+
+
+
+
+
+- [x] Completed task
+- [ ] Incomplete task
+  - [ ] Sub-task 1
+  - [x] Sub-task 2
+  - [ ] Sub-task 3
+1. [x] Completed task
+1. [ ] Incomplete task
+   1. [ ] Sub-task 1
+   1. [x] Sub-task 2
+
+
+
+
+
