@@ -64,3 +64,82 @@ Alt-H1
 
 Alt-H2
 ------
+
+
+
+Inline-style (hover to see title text):
+
+![alt text](img/markdown_logo.png "Title Text")
+
+Reference-style (hover to see title text):
+
+![alt text1][logo]
+
+[logo]: img/markdown_logo.png "Title Text"
+
+
+
+
+Here's a sample video:
+
+![Sample Video](img/markdown_video.mp4)
+
+
+
+
+<dl>
+  <dt>Definition list</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. HTML <em>tags</em> will <b>always</b> work.</dd>
+</dl>
+
+
+
+
+
+
+
+
+
+<dl>
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. HTML tags will always work.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>
+
+  Does *not* work **very** well. HTML tags will always work.
+
+  </dd>
+</dl>
+
+
+
+
+
+| header 1 | header 2 | header 3 |
+| ---      |  ------  |----------|
+| cell 1   | cell 2   | cell 3   |
+| cell 4 | cell 5 is longer | cell 6 is much longer than the others, but that's ok. It will eventually wrap the text when the cell is too large for the display size. |
+| cell 7   |          | cell <br> 9 |
+
+
+
+
+
+
+
+| Left Aligned | Centered | Right Aligned | Left Aligned | Centered | Right Aligned |
+| :---         | :---:    | ---:          | :----------- | :------: | ------------: |
+| Cell 1       | Cell 2   | Cell 3        | Cell 4       | Cell 5   | Cell 6        |
+| Cell 7       | Cell 8   | Cell 9        | Cell 10      | Cell 11  | Cell 12       |
+
+
+
+
+
+
+
+
